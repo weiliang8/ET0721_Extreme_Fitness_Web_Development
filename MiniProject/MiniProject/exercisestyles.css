@@ -1,0 +1,55 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 8 Aug, 2021, 1:31:58 PM
+    Author     : Mark
+*/
+
+* {
+    text-align: left;
+    font-family: arial;
+    margin-left: 8rem;
+    margin-right:8rem;
+}
+
+h1{
+    margin-top: 5rem;
+    font-weight: bold;
+    font-size: 70px;
+    margin-left: 8rem;
+    margin-right:8rem;
+    text-align: center;
+}
+
+h3{
+    margin-top: 1rem;
+    font-size: 30px;
+    margin-left: 8rem;
+    margin-right:8rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+p{
+    text-align: center;
+}
+
+.des{
+    margin-top: 3rem;
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 8rem;
+    margin-bottom: 8rem;
+    margin-right:8rem;
+}
+
+body{
+    background-color: #f6f6f6;
+}
+
+r{
+    color: red;
+}

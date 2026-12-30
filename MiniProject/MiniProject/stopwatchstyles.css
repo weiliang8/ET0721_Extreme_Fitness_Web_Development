@@ -1,0 +1,66 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 8 Aug, 2021, 5:06:43 PM
+    Author     : Mark
+*/
+
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  font-family: 'IBM Plex Sans', sans-serif;
+}
+body {
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #f2f4f6;
+}
+.wrapper {
+  width: 400px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 10px 20px rgb(64 64 64 / 5%);
+  border: 1px solid rgb(64 64 64 / 5%);
+}
+div#stopwatch {
+  font-size: 50px;
+  line-height: 60px;    
+  text-align: center;
+  padding: 0 0 50px 0;
+}
+ul#buttons {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+ul#buttons button {
+  background-color: #263337;
+  border: transparent;
+  width: 100px;
+  color: #ffffff;
+  font-size: 18px;
+  text-align: left;
+  display: block;
+  padding: 10px 0 10px 20px;
+  cursor: pointer;
+}
+
+ul#buttons button:hover {
+  border: transparent;
+  width: 100px;
+  color: #ffffff;
+  font-size: 18px;
+  text-align: left;
+  display: block;
+  padding: 10px 0 10px 20px;
+  cursor: pointer;
+  background-color: red;
+  transition: all 0.4s ease-out;
+}

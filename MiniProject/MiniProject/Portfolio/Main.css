@@ -1,0 +1,61 @@
+/* Globals */
+body {
+  font-family: arial;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f6f6f6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+  font-family: arial;
+}
+
+h3, .title, .adm{
+    text-align: center;
+}
+
+/* Classes */
+.masthead {
+  background: #d5d7db;
+  padding-left: 24px;
+  font-size: 14px;
+}
+
+.header {
+  background-color: #6ace77;
+  padding: 24px;
+  text-align: center;
+  color: white;
+  background-color: maroon;
+}
+
+.main {
+  margin-top: 2rem;
+  background-color: #f6f6f6;
+  flex-grow: 1;
+}
+
+.card {
+  width: 300px;
+}
+
+.row{
+    margin-bottom: 4rem;
+}
+
+.btn-primary{
+    font-size: 14px;
+    background-color: #263337;
+    outline: none;
+    border: none;
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+.btn-primary:hover{
+    cursor: pointer;
+    background-color: red;
+    transition: all 0.4s ease-out;
+}
