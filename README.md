@@ -1,4 +1,4 @@
-Developed for **ET0721: Client-Server Application Development**, AY2021/2022 Semester 1, Singapore Polytechnic.
+Developed for **ET0721: Client-Server Application Development**, AY2021/2022 Semester 1, Singapore Polytechnic
 
 # Extreme Fitness – Health and Fitness Website
 
@@ -124,21 +124,21 @@ Shared files such as the navigation bar, footer and login pages are repeated in 
 
 ### Installation
 
-1. Clone or download this repository.
-2. Copy the **inner** `MiniProject/MiniProject` folder into your web root (`www` for WampServer, `htdocs` for XAMPP). Keep the name `MiniProject`, because the page links depend on it.
-3. In phpMyAdmin, create a database named `project`.
-4. Import `FINAL SQL/FINAL SQL/project.sql` into that database.
+1. Clone or download this repository
+2. Copy the **inner** `MiniProject/MiniProject` folder into your web root (`www` for WampServer, `htdocs` for XAMPP). Keep the name `MiniProject`, because the page links depend on it
+3. In phpMyAdmin, create a database named `project`
+4. Import `FINAL SQL/FINAL SQL/project.sql` into that database
 5. Start Apache and MySQL, then open:
 
    ```
    http://localhost:8080/MiniProject/index_home_page.php
    ```
 
-   If Apache runs on another port, change `8080` to match. Also update the payment redirect in `shopping/shop_cart.php`, which uses port 8080.
+   If Apache runs on another port, change `8080` to match. Also update the payment redirect in `shopping/shop_cart.php`, which uses port 8080
 
 ### Configuration
 
-* **Database:** search the PHP files for `<REPLACE_USERNAME>` and `<REPLACE_PASSWORD>`, and replace every one with your MySQL username and password. A default WampServer or XAMPP install uses `root` with an empty password. The site will not connect until you do.
-* **PayPal:** in `shopping/shop_cart.php`, replace `<REPLACE_PAYPAL_CLIENT_ID>` with your own PayPal **sandbox** client ID. Checkout will not work until you do.
-* **Admin pages:** choose **Admin Control** in the footer to log in. The imported `users` table includes sample accounts, and those with `user_type` set to `admin` are administrators.
+* **Database:** search the PHP files for `<REPLACE_USERNAME>` and `<REPLACE_PASSWORD>`, and replace every one with your MySQL username and password. A default WampServer or XAMPP install uses `root` with an empty password. The site will not connect until you do
+* **PayPal:** in `shopping/shop_cart.php`, replace `<REPLACE_PAYPAL_CLIENT_ID>` with your own PayPal **sandbox** client ID. Checkout will not work until you do
+* **Admin pages:** choose **Admin Control** in the footer to log in. The imported `users` table includes sample accounts, and those with `user_type` set to `admin` are administrators
 
