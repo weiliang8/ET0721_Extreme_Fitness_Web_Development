@@ -1,4 +1,4 @@
-Developed for **ET0721: Client-Server Application Development**, Singapore Polytechnic.
+Developed for **ET0721: Client-Server Application Development**, AY2021/2022 Semester 1, Singapore Polytechnic.
 
 # Extreme Fitness – Health and Fitness Website
 
