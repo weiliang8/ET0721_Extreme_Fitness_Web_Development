@@ -15,7 +15,7 @@ It is built with **HTML, CSS and JavaScript** on the front end, and **PHP** with
 | Front end | HTML, CSS, JavaScript, Bootstrap, jQuery|
 | Back end | PHP  |
 | Database | MySQL|
-| Integrations | PayPal JavaScript SDK, YouTube embeds, Google Maps embed |
+| Integrations | PayPal JavaScript SDK, YouTube embeds, Google Maps embeds |
 
 
 ## Features
