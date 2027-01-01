@@ -146,6 +146,7 @@ Shared files such as the navigation bar, footer and login pages are repeated in 
 
 Built in a team of 4. I worked on the shop and the feedback system:
 
-* **Shop:** built the user interface and the PHP and MySQL as backend, which including the announment, product listing and shopping cart as well as admin page to add, update and delete announment and products informations
+* **Shop:** built the user interface and the back end using PHP and MySQL, including the product listing and shopping cart
+* **Shop admin:** built admin pages to add, update and delete products and announcements
 * **Payment:** integrated PayPal checkout using the PayPal JavaScript SDK, tested in sandbox mode
 * **Feedback:** built a validated feedback form that saves to the database, and an admin page to view and delete submissions
