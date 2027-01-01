@@ -142,3 +142,10 @@ Shared files such as the navigation bar, footer and login pages are repeated in 
 * **PayPal:** in `shopping/shop_cart.php`, replace `<REPLACE_PAYPAL_CLIENT_ID>` with your own PayPal **sandbox** client ID. Checkout will not work until you do
 * **Admin pages:** choose **Admin Control** in the footer to log in. The imported `users` table includes sample accounts, and those with `user_type` set to `admin` are administrators
 
+## Contribution
+
+Built in a team of 4. I worked on the shop and the feedback system:
+
+* **Shop:** built the user interface and the PHP and MySQL as backend, which including the product listing and shopping cart and admin page to add, update and delete products, including image uploads
+* **Payment:** integrated PayPal checkout using the PayPal JavaScript SDK, tested in sandbox mode
+* **Feedback:** built a validated feedback form that saves to the database, and an admin page to view and delete submissions
